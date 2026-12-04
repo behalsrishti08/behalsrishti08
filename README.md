@@ -123,6 +123,23 @@ fastest driver is.*
 | **Engineering & Visualization** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![CesiumJS](https://img.shields.io/badge/CesiumJS-6C9B43?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square) |
 
 ---
+
+## Publications & Research
+
+| Paper | Venue | Link |
+| :--- | :--- | :---: |
+| **Same Resume, Different Future: Racial and Gender Bias in LLM Hiring Decisions** | IEEE BigData 2026 · BIGETHICS · Accepted | Coming soon |
+| **Analyzing Prediction of Depression and Anxiety on Reddit: A Multi-task Learning Approach through GMMTL** | Research Square, 2023 · Preprint | [Paper](https://doi.org/10.21203/rs.3.rs-2759059/v1) |
+| **The Efficacy of PRISTINE: Revealing Concealed Opioid Crisis Trends via Reddit Examination** | Research Square, 2023 · Preprint | [Paper](https://doi.org/10.21203/rs.3.rs-2758553/v1) |
+| **From Guest to Family: An Innovative Framework for Enhancing Memorable Experiences in the Hotel Industry** | IEEE/ACM ASONAM, 2023 | [Paper](https://doi.org/10.1145/3625007.3632331) |
+
+**Research Areas:** Responsible AI · Algorithmic Fairness ·
+Natural Language Processing · Multi-task Learning ·
+Social Computing · LLM Evaluation
+
+[![ORCID](https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-8614-5217)
+
+---
 <details>
 <summary><b>Artificial Intelligence & LLM Engineering</b></summary>
 
