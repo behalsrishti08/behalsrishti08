@@ -111,24 +111,6 @@ fastest driver is.*
 
 ---
 
-### 🔬 LLM Evaluation & Investigative Intelligence
-
-Ongoing research into evidence-grounded reasoning,
-real-world LLM evaluation, and responsible AI for
-investigative and legal applications.
-
-<details>
-<summary><b>Research directions</b></summary>
-
-- Real-world investigative and legal transcript datasets.
-- Evidence sufficiency and source grounding.
-- LLM benchmarking and reliability.
-- Human oversight and responsible AI.
-
-</details>
-
----
-
 <h2 align="center">Languages, Frameworks & Tools</h2>
 
 <h3 align="center">Programming & Data Science</h3>
