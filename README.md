@@ -124,20 +124,22 @@ fastest driver is.*
 
 ---
 
+
 ## Publications & Research
 
-| Paper | Venue | Link |
-| :--- | :--- | :---: |
+| Paper | Venue / Affiliation | Links |
+| :--- | :--- | :--- |
 | **Same Resume, Different Future: Racial and Gender Bias in LLM Hiring Decisions** | IEEE BigData 2026 · BIGETHICS · Accepted | Coming soon |
-| **Analyzing Prediction of Depression and Anxiety on Reddit: A Multi-task Learning Approach through GMMTL** | Research Square, 2023 · Preprint | [Paper](https://doi.org/10.21203/rs.3.rs-2759059/v1) |
-| **The Efficacy of PRISTINE: Revealing Concealed Opioid Crisis Trends via Reddit Examination** | Research Square, 2023 · Preprint | [Paper](https://doi.org/10.21203/rs.3.rs-2758553/v1) |
-| **From Guest to Family: An Innovative Framework for Enhancing Memorable Experiences in the Hotel Industry** | IEEE/ACM ASONAM, 2023 | [Paper](https://doi.org/10.1145/3625007.3632331) |
+| **Analyzing Prediction of Depression and Anxiety on Reddit: A Multi-task Learning Approach through GMMTL** | Virginia Tech · ASONAM 2022 Poster · 2023 Preprint | [Virginia Tech](https://people.cs.vt.edu/~ctlu/Publication/2022/ASONAM2022-Shailik-Poster.pdf) · [Preprint](https://doi.org/10.21203/rs.3.rs-2759059/v1) |
+| **The Efficacy of PRISTINE: Revealing Concealed Opioid Crisis Trends via Reddit Examination** | Virginia Tech · Research Square 2023 | [Preprint](https://doi.org/10.21203/rs.3.rs-2758553/v1) |
+| **From Guest to Family: An Innovative Framework for Enhancing Memorable Experiences in the Hotel Industry** | IEEE/ACM ASONAM 2023 | [Paper](https://doi.org/10.1145/3625007.3632331) |
 
-**Research Areas:** Responsible AI · Algorithmic Fairness ·
-Natural Language Processing · Multi-task Learning ·
-Social Computing · LLM Evaluation
+**Research Areas:** Responsible AI · Algorithmic Fairness · NLP ·
+Multi-task Learning · Active Learning · Explainable AI · Social Computing
 
 [![ORCID](https://img.shields.io/badge/ORCID-Research_Profile-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0007-8614-5217)
+
+---
 
 ---
 <details>
