@@ -111,74 +111,18 @@ fastest driver is.*
 
 ---
 
-<h2 align="center">Languages, Frameworks & Tools</h2>
 
-<h3 align="center">Programming & Data Science</h3>
+## Technical Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,js&theme=dark" alt="Python, MySQL, JavaScript"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="Scikit-learn"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter"/>
-</p>
-
-<h3 align="center">AI & Agentic Engineering</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
-  <img src="https://img.shields.io/badge/LangGraph-245C4F?style=for-the-badge" alt="LangGraph"/>
-  <img src="https://img.shields.io/badge/OpenAI-202020?style=for-the-badge" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/Qwen-615CED?style=for-the-badge" alt="Qwen"/>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
-</p>
-
-<h3 align="center">Google Cloud Platform</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=gcp&theme=dark" alt="Google Cloud"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Vertex_AI-4285F4?style=for-the-badge" alt="Vertex AI"/>
-  <img src="https://img.shields.io/badge/Cloud_Run-4285F4?style=for-the-badge" alt="Cloud Run"/>
-  <img src="https://img.shields.io/badge/Artifact_Registry-4285F4?style=for-the-badge" alt="Artifact Registry"/>
-  <img src="https://img.shields.io/badge/IAM-34A853?style=for-the-badge" alt="IAM"/>
-  <img src="https://img.shields.io/badge/Secret_Manager-EA4335?style=for-the-badge" alt="Secret Manager"/>
-  <img src="https://img.shields.io/badge/Cloud_CLI-4285F4?style=for-the-badge" alt="Cloud CLI"/>
-</p>
-
-<h3 align="center">Firebase & Application Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=firebase,flutter,dart&theme=dark" alt="Firebase, Flutter, Dart"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Firestore-FF9100?style=for-the-badge" alt="Firestore"/>
-  <img src="https://img.shields.io/badge/Firebase_Authentication-FFA000?style=for-the-badge" alt="Firebase Authentication"/>
-  <img src="https://img.shields.io/badge/Firebase_AI_Logic-FFCA28?style=for-the-badge" alt="Firebase AI Logic"/>
-  <img src="https://img.shields.io/badge/Cloud_Functions-4285F4?style=for-the-badge" alt="Cloud Functions"/>
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab"/>
-</p>
-
-<h3 align="center">Software & Product Engineering</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,opencv&theme=dark" alt="Docker, Git, GitHub, VS Code, OpenCV"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/CesiumJS-6C9B43?style=for-the-badge" alt="CesiumJS"/>
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg"/>
-  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs"/>
-</p>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages & Data Science** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| **AI & Agentic Systems** | ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-245C4F?style=flat-square) ![OpenAI](https://img.shields.io/badge/OpenAI-202020?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square) ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) |
+| **Cloud & Infrastructure** | ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![Vertex AI](https://img.shields.io/badge/Vertex_AI-4285F4?style=flat-square) ![Cloud Run](https://img.shields.io/badge/Cloud_Run-4285F4?style=flat-square) ![Artifact Registry](https://img.shields.io/badge/Artifact_Registry-4285F4?style=flat-square) ![IAM](https://img.shields.io/badge/IAM-34A853?style=flat-square) ![Secret Manager](https://img.shields.io/badge/Secret_Manager-EA4335?style=flat-square) ![gcloud](https://img.shields.io/badge/gcloud_CLI-4285F4?style=flat-square) |
+| **Application Development** | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![Firestore](https://img.shields.io/badge/Firestore-FF9100?style=flat-square) ![Firebase Auth](https://img.shields.io/badge/Firebase_Auth-FFA000?style=flat-square) ![Cloud Functions](https://img.shields.io/badge/Cloud_Functions-4285F4?style=flat-square) ![AI Logic](https://img.shields.io/badge/Firebase_AI_Logic-FFCA28?style=flat-square) |
+| **Engineering & Visualization** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![CesiumJS](https://img.shields.io/badge/CesiumJS-6C9B43?style=flat-square) ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=flat-square) |
 
 ---
-
-<h2 align="center">Engineering & ML Concepts</h2>
-
 <details>
 <summary><b>Artificial Intelligence & LLM Engineering</b></summary>
 
