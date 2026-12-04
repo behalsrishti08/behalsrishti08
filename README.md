@@ -9,9 +9,13 @@
   <b>Applied AI Engineer | Researcher | Data Scientist</b>
 </p>
 
+
 <p align="center">
   <a href="https://www.linkedin.com/in/behalsrishti/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"/>
+  </a>
+  <a href="https://devpost.com/srishti-behal08">
+    <img src="https://img.shields.io/badge/Devpost-003E54?style=for-the-badge&logo=devpost&logoColor=white" alt="Devpost"/>
   </a>
   <a href="https://orcid.org/0009-0007-8614-5217">
     <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"/>
